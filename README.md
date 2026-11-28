@@ -1,2 +1,2 @@
 # all-study-notes
-this is a personal learning note sets.
+these are all my personal study notes on math, machine learning, development skills, and more.
