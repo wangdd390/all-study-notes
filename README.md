@@ -9,27 +9,27 @@
 
 ```shell
 |-- all-study-notes
-	|-- cppdev
+   |-- cppdev
 	  |-- linux
 	  |-- cpp
 	  |-- qt
 	  |-- redis
 	  |-- workflow
-	|-- math
+   |-- math
 	  |-- 高等数学
 	  |-- 线性代数
 	  |-- 概率论与数理统计
 	  |-- 离散数学
-	|-- algorithm
+   |-- algorithm
 	  |-- acm
 	  |-- leetcode
 	  |-- luogu
-	|-- cs
+   |-- cs
 	  |-- 操作系统
 	  |-- 计算机组成原理
 	  |-- 数据结构与算法
 	  |-- 计算机网络
-	|-- bigdata
+   |-- bigdata
 	  |-- java
 	  |-- maven
 	  |-- mysql
@@ -42,7 +42,7 @@
 	  |-- flink
 	  |-- hudi
 	  |-- paimon
-	|-- embedsoftwaredev
+   |-- embedsoftwaredev
 	  |-- 数电模电与计算机原理
 	  |-- C编程
 	  |-- 单片机开发
