@@ -10,44 +10,44 @@
 ```shell
 |-- all-study-notes
    |-- cppdev
-	  |-- linux
-	  |-- cpp
-	  |-- qt
-	  |-- redis
-	  |-- workflow
+	 |-- linux
+	 |-- cpp
+	 |-- qt
+	 |-- redis
+	 |-- workflow
    |-- math
-	  |-- 高等数学
-	  |-- 线性代数
-	  |-- 概率论与数理统计
-	  |-- 离散数学
+	 |-- 高等数学
+	 |-- 线性代数
+	 |-- 概率论与数理统计
+	 |-- 离散数学
    |-- algorithm
-	  |-- acm
-	  |-- leetcode
-	  |-- luogu
+	 |-- acm
+	 |-- leetcode
+	 |-- luogu
    |-- cs
-	  |-- 操作系统
-	  |-- 计算机组成原理
-	  |-- 数据结构与算法
-	  |-- 计算机网络
+	 |-- 操作系统
+	 |-- 计算机组成原理
+	 |-- 数据结构与算法
+	 |-- 计算机网络
    |-- bigdata
-	  |-- java
-	  |-- maven
-	  |-- mysql
-	  |-- hadoop
-	  |-- hive
-	  |-- flume
-	  |-- kafka
-	  |-- spark
-	  |-- hbase
-	  |-- flink
-	  |-- hudi
-	  |-- paimon
+	 |-- java
+	 |-- maven
+	 |-- mysql
+	 |-- hadoop
+	 |-- hive
+	 |-- flume
+	 |-- kafka
+	 |-- spark
+	 |-- hbase
+	 |-- flink
+	 |-- hudi
+	 |-- paimon
    |-- embedsoftwaredev
-	  |-- 数电模电与计算机原理
-	  |-- C编程
-	  |-- 单片机开发
-	  |-- 上位机开发
-	  |-- linux驱动
+	 |-- 数电模电与计算机原理
+	 |-- C编程
+	 |-- 单片机开发
+	 |-- 上位机开发
+	 |-- linux驱动
 	  
 ```
 
